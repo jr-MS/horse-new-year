@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>马年新春 - 创意生成器</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">🐴 马年新春创意生成器</h1>
+            <p class="tagline">让创意点亮新年</p>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2 class="hero-title">欢度新春佳节</h2>
+            <p class="hero-subtitle">AI赋能，为您生成独特的新年创意作品</p>
+            <div class="lanterns">
+                <div class="lantern"></div>
+                <div class="lantern"></div>
+                <div class="lantern"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content - Feature Grid -->
+    <main class="main-content">
+        <div class="container">
+            <div class="features-grid">
+                <!-- Feature 1: 对联 -->
+                <div class="feature-card" id="couplet-card">
+                    <div class="card-icon">🧧</div>
+                    <h3 class="card-title">对联生成器</h3>
+                    <p class="card-description">生成传统春联，寓意美好祝福</p>
+                    <button class="btn btn-primary" onclick="openGenerator('couplet')">立即生成</button>
+                    <div class="card-preview">
+                        <div class="couplet-preview">
+                            <div class="couplet-line">春风得意马蹄疾</div>
+                            <div class="couplet-line">福气盈门龙凤呈</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 2: 窗花 -->
+                <div class="feature-card" id="paper-cutting-card">
+                    <div class="card-icon">❄️</div>
+                    <h3 class="card-title">窗花设计器</h3>
+                    <p class="card-description">设计精美剪纸窗花图案</p>
+                    <button class="btn btn-primary" onclick="openGenerator('paper-cutting')">立即生成</button>
+                    <div class="card-preview">
+                        <div class="paper-cutting-preview">
+                            <svg viewBox="0 0 100 100" class="window-flower">
+                                <circle cx="50" cy="50" r="40" fill="#d4145a" opacity="0.8"/>
+                                <path d="M50,10 L55,45 L90,50 L55,55 L50,90 L45,55 L10,50 L45,45 Z" fill="#ff6b9d"/>
+                                <circle cx="50" cy="50" r="15" fill="#fff"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Feature 3: 壁纸 -->
+                <div class="feature-card" id="wallpaper-card">
+                    <div class="card-icon">🖼️</div>
+                    <h3 class="card-title">壁纸创作器</h3>
+                    <p class="card-description">创建个性化新年壁纸</p>
+                    <button class="btn btn-primary" onclick="openGenerator('wallpaper')">立即生成</button>
+                    <div class="card-preview wallpaper-preview">
+                        <div class="wallpaper-gradient"></div>
+                    </div>
+                </div>
+
+                <!-- Feature 4: 视频 -->
+                <div class="feature-card" id="video-card">
+                    <div class="card-icon">🎬</div>
+                    <h3 class="card-title">新年视频</h3>
+                    <p class="card-description">生成动态新年祝福视频</p>
+                    <button class="btn btn-primary" onclick="openGenerator('video')">立即生成</button>
+                    <div class="card-preview">
+                        <div class="video-preview">
+                            <div class="play-icon">▶️</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Generator Modal -->
+    <div id="generator-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeGenerator()">&times;</span>
+            <div id="generator-container"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 马年新春创意生成器 | 祝您新春快乐，万事如意！</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
