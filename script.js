@@ -22,11 +22,6 @@ function openGenerator(type) {
     
     container.innerHTML = content;
     modal.style.display = 'block';
-    
-    // Add event listeners after content is loaded
-    setTimeout(() => {
-        attachGeneratorListeners(type);
-    }, 100);
 }
 
 function closeGenerator() {
@@ -523,12 +518,6 @@ function generateVideo() {
 
 function downloadVideo() {
     alert('新年视频已生成！在实际应用中，这里会下载高质量的MP4视频文件。');
-}
-
-// Attach event listeners based on generator type
-function attachGeneratorListeners(type) {
-    // Event listeners are now handled by inline onclick handlers
-    // This function can be used for additional setup if needed
 }
 
 // Add some interactive effects
